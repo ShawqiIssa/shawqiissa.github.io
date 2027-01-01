@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shawqiissa.github.io/sitemap.xml
